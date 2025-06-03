@@ -8,5 +8,25 @@
 A Forca é um jogo de adivinhação de palavras, supostamente originário da Inglaterra. O primeiro registro oficial foi encontrado em 1894 no livro “Traditional Games". O principal objetivo é descobrir a palavra escolhida, tendo como pistas a quantidade de letras e o tema relacionado. A cada letra que é errada, uma parte do corpo do enforcado é desenhada. O jogo se encerra quando a palavra é adivinhada corretamente ou quando todas as partes do enforcado são completadas.<br>
 **Curiosidade:**<br> Embora seja um jogo bastante simples, ele ativa várias áreas cognitivas do cérebro, além de aumentar o vocabulário, o raciocínio lógico, a memória e aprimorar a habilidade de fazer inferências a partir de informações limitadas.<br>
 **Jogabilidade:** <br> Após a tela inicial, será apresentado ao jogador 4 opções de temas, sendo eles: Animais, cidades, profissões e objetos. Esses temas correspondem ao assunto ao qual as palavras que o usuário vai ter que adivinhar correspondem, dando assim, mais autonomia e escolha para o jogador, que depois de escolher o tema terá que escolher letras para acertar a palavra inicialmente oculta na tela principal. As letras serão escolhidas por comando de voz, e de acordo com a letra dita a mesma ficará vermelha no alfabeto exibido na parte inferior da tela, facilitando desta forma suas próximas escolhas. Para finalizar o jogo, depois do encerramento na página principal, será exibida a pontuação do jogador.
+## 2.1 Funcionalidades principais:
+1. Motor do jogo:
+* Ordem aleatória de palavras pré definidas;
+* Detecção de acertos e erros;
+* Palavras de acordo com o tema;
+* Sistema de pontuação;
+2. Interface gráfica:
+* Telas de início, principal e final;
+* Partes do corpo do boneco;
+* Aparição da letra em caso de acerto;
+* Letras já selecionadas ficam vermelhas;
+* Display de pontuação;
+* Alfabeto
+3. Efeitos sonoros:
+* Som de acerto;
+* Som de erro;
+* Música de fundo;
+* Game over;
+* Vitória
+## 2.2 Arquitetura do código:
 
 
