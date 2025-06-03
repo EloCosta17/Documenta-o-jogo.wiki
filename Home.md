@@ -28,5 +28,20 @@ A Forca é um jogo de adivinhação de palavras, supostamente originário da Ing
 * Game over;
 * Vitória
 ## 2.2 Arquitetura do código:
+hangman_game/
+├── main.py            # Ponto de entrada do jogo (inicialização e loop principal)
+├── game.py            # Lógica principal do jogo (controle de estado, verificação de vitória/derrota)
+├── gerenciador.py     # Gerenciamento de temas e palavras
+├── ui/                # Interface do usuário
+│   ├── render.py      # Renderização gráfica utilizando Pygame
+│   └── sons.py        # Gerenciamento de efeitos sonoros
+├── ativas/            # Recursos do jogo
+│   ├── imagens/        # Imagens utilizadas no jogo (ex: forca, letras)
+│   └── sons/        # Arquivos de áudio (ex: acertos, erros)
+├── utili/             # Utilitários
+│   ├── config.py      # Configurações e constantes (cores, fontes, tamanhos)
+│   └── ajudantes.py     # Funções auxiliares diversas
+└── data/
+    └── words.json     # Arquivo JSON contendo os temas e suas respectivas palavras
 
 
