@@ -42,6 +42,6 @@ hangman_game/<br>
 │   ├── config.py      # Configurações e constantes (cores, fontes, tamanhos)<br>
 │   └── ajudantes.py     # Funções auxiliares diversas<br>
 └── data/
-    └── words.json     # Arquivo JSON contendo os temas e suas respectivas palavras<br>
+    └── palavras.json     # Arquivo JSON contendo os temas e suas respectivas palavras<br
 
 
