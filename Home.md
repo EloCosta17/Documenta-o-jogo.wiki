@@ -1,3 +1,12 @@
 # Documentação do projeto: Jogo de forca por comando de voz
-## Visão geral:
-**Tecnologia Utilizada:** Python + Pygame 
+## 1. Visão geral:
+**Tecnologia Utilizada:** Python + Pygame<br>
+**Descrição:** Implementação do jogo de forca utilizando a biblioteca pygame para renderização gráfica e lógica de jogo, e usando comando de voz para o desenvolvimento principal e uma interface gráfica simples, porém atrativa.<br>
+**Objetivo**: Criar uma versão funcional e com boa jogabilidade do jogo de forca, com o recurso de escolher as letras por meio de comando de voz, inovando assim a experiência e tornando-a mais atrativa e acessível para indivíduos com limitações motoras, além de adicionar um aspecto mais distinto e cativante.
+## 2. Descrição detalhada do projeto:
+**O que representa o jogo da Forca?**<br>
+A Forca é um jogo de adivinhação de palavras, supostamente originário da Inglaterra. O primeiro registro oficial foi encontrado em 1894 no livro “Traditional Games". O principal objetivo é descobrir a palavra escolhida, tendo como pistas a quantidade de letras e o tema relacionado. A cada letra que é errada, uma parte do corpo do enforcado é desenhada. O jogo se encerra quando a palavra é adivinhada corretamente ou quando todas as partes do enforcado são completadas.<br>
+**Curiosidade:**<br> Embora seja um jogo bastante simples, ele ativa várias áreas cognitivas do cérebro, além de aumentar o vocabulário, o raciocínio lógico, a memória e aprimorar a habilidade de fazer inferências a partir de informações limitadas.<br>
+**Jogabilidade:** <br> Após a tela inicial, será apresentado ao jogador 4 opções de temas, sendo eles: Animais, cidades, profissões e objetos. Esses temas correspondem ao assunto ao qual as palavras que o usuário vai ter que adivinhar correspondem, dando assim, mais autonomia e escolha para o jogador, que depois de escolher o tema terá que escolher letras para acertar a palavra inicialmente oculta na tela principal. As letras serão escolhidas por comando de voz, e de acordo com a letra dita a mesma ficará vermelha no alfabeto exibido na parte inferior da tela, facilitando desta forma suas próximas escolhas. Para finalizar o jogo, depois do encerramento na página principal, será exibida a pontuação do jogador.
+
+
