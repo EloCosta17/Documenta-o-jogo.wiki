@@ -46,7 +46,7 @@ hangman_game/
     └── palavras.json     # Arquivo JSON contendo os temas e suas respectivas palavras<br>
 ```
 ## 3. Etapas de entrega(Cronograma detalhado):
-##Etapa 1: Protótipo Inicial (Semanas 1–2)
+## Etapa 1: Protótipo Inicial (Semanas 1–2)
 Configuração do Ambiente:
 
 Instalação do Python 3.10+ e Pygame 2.5+.
