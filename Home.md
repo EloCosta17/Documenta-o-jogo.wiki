@@ -75,6 +75,6 @@ hangman_game/
 
 ## 4. Requisitos técnicos: 
 ```
-Pygame == 2.5.2
+Pygame==2.5.2
 
 
