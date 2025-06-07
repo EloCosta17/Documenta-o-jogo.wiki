@@ -73,6 +73,8 @@ hangman_game/
 * Correção de Bugs e Otimizações
 * Documentação e Preparação para Entrega
 
-
+## 4. Requisitos técnicos: 
+```
+Pygame == 2.5.2
 
 
