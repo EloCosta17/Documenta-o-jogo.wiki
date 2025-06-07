@@ -53,103 +53,26 @@ hangman_game/
 * Implementação do Grid e renderização básica.
 
 
-Desenvolvimento da lógica básica do jogo no terminal:
-
-Seleção aleatória de palavras.
-
-Entrada de letras pelo usuário.
-
-Verificação de acertos e erros.
-
-Contagem de tentativas restantes.
-
-Criação de uma versão inicial da interface gráfica com Pygame:
-
-Exibição da palavra com letras ocultas.
-
-Exibição das letras já tentadas.
-
-Representação gráfica da forca.
-
 ### Etapa 2: Lógica Avançada e Interface (Mês 2)
 
-* Gerenciamento de Temas e Palavras:
+* Gerenciamento de Temas e Palavras
+* Aprimoramento da Interface Gráfica
+* Melhorias na Jogabilidade
 
-Estruturação do arquivo words.json com 4 temas e 4 palavras cada:
-
-json
-CopiarEditar
-{
-  "Frutas": ["banana", "maçã", "uva", "abacaxi"],
-  "Animais": ["cachorro", "gato", "elefante", "leão"],
-  "Países": ["brasil", "canadá", "japão", "frança"],
-  "Cores": ["vermelho", "azul", "verde", "amarelo"]
-}
-Implementação da seleção aleatória de tema e palavra no início do jogo.
-
-* Aprimoramento da Interface Gráfica:
-
-Exibição do tema atual na tela.
-
-Atualização dinâmica da palavra oculta conforme o jogador acerta letras.
-
-Indicação visual das letras erradas e número de tentativas restantes.
-
-Animação progressiva da forca conforme o número de erros aumenta.
-
-* Melhorias na Jogabilidade:
-
-Implementação de controles via teclado para entrada de letras.
-
-Prevenção de entradas repetidas.
-
-Feedback visual e sonoro para acertos e erros.
 
 ### Etapa 3: Polimento e Recursos Adicionais (Mês 3)
 
-* Interface de Usuário Aprimorada:
+* Interface de Usuário Aprimorada
+* Sistema de Pontuação e Níveis
+* Recursos Multimídia
 
-Criação de menus:
-
-Tela inicial com opções de iniciar jogo, visualizar instruções e sair.
-
-Tela de pausa acessível durante o jogo.
-
-Tela de game over com opção de reiniciar ou voltar ao menu principal.
-
-* Sistema de Pontuação e Níveis:
-
-Implementação de sistema de pontuação baseado em acertos e erros.
-
-Registro e exibição de pontuações mais altas.
-
-Introdução de níveis de dificuldade ajustando o número de tentativas permitidas.
-
-* Recursos Multimídia:
-
-Adição de efeitos sonoros para eventos como acertos, erros, vitória e derrota.
-
-Inclusão de músicas de fundo temáticas para cada tema.
 
 ### Etapa 4: Testes e Entrega Final (Mês 4)
 
-* Testes de Usabilidade:
+* Testes de Usabilidade
+* Correção de Bugs e Otimizações
+* Documentação e Preparação para Entrega
 
-Realização de sessões de teste com usuários para coletar feedback sobre a jogabilidade e interface.
-
-* Correção de Bugs e Otimizações:
-
-Identificação e correção de erros no código.
-
-Otimização do desempenho do jogo para diferentes sistemas.
-
-* Documentação e Preparação para Entrega:
-
-Criação de um arquivo README.md com instruções de instalação e uso.
-
-Comentários no código explicando as principais funções e estruturas.
-
-Organização dos arquivos e pastas para facilitar a manutenção e futuras atualizações.
 
 
 
