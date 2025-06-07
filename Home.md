@@ -63,7 +63,7 @@ hangman_game/
 ### Etapa 3: Polimento e Recursos Adicionais (Mês 3)
 
 * Interface de Usuário Aprimorada
-* Sistema de Pontuação e Níveis
+* Sistema de Pontuação 
 * Recursos Multimídia
 
 
