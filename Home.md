@@ -7,8 +7,8 @@
 **O que representa o jogo da Forca?**<br>
 A Forca é um jogo de adivinhação de palavras, supostamente originário da Inglaterra. O primeiro registro oficial foi encontrado em 1894 no livro “Traditional Games". O principal objetivo é descobrir a palavra escolhida, tendo como pistas a quantidade de letras e o tema relacionado. A cada letra que é errada, uma parte do corpo do enforcado é desenhada. O jogo se encerra quando a palavra é adivinhada corretamente ou quando todas as partes do enforcado são completadas.<br>
 **Curiosidade:**<br> Embora seja um jogo bastante simples, ele ativa várias áreas cognitivas do cérebro, além de aumentar o vocabulário, o raciocínio lógico, a memória e aprimorar a habilidade de fazer inferências a partir de informações limitadas.<br>
-**Jogabilidade:** <br> Após a tela inicial, será apresentado ao jogador 4 opções de temas, sendo eles: Animais, cidades, profissões e objetos. Esses temas correspondem ao assunto ao qual as palavras que o usuário vai ter que adivinhar correspondem, dando assim, mais autonomia e escolha para o jogador, que depois de escolher o tema terá que escolher letras para acertar a palavra inicialmente oculta na tela principal. As letras serão escolhidas por comando de voz, e de acordo com a letra dita a mesma ficará vermelha no alfabeto exibido na parte inferior da tela, facilitando desta forma suas próximas escolhas. Para finalizar o jogo, depois do encerramento na página principal, será exibida a pontuação do jogador.
-## 2.1 Funcionalidades principais:
+**Jogabilidade:** <br> Após a tela inicial, será apresentado ao jogador 4 opções de temas, sendo eles: Animais, cidades, profissões e objetos. Esses temas correspondem ao assunto ao qual as palavras que o usuário vai ter que adivinhar correspondem, dando assim, mais autonomia e escolha para o jogador, que depois de escolher o tema terá que escolher letras para acertar a palavra inicialmente oculta na tela principal. A cada letra certa a mesma aparecerá na tela, e a cada letra errada, irá aparecer uma parte do corpo do enforcado. As letras serão escolhidas por comando de voz, e de acordo com a letra dita a mesma ficará vermelha no alfabeto exibido na parte inferior da tela, facilitando desta forma suas próximas escolhas. Para finalizar o jogo, depois do encerramento na página principal, será exibida a pontuação do jogador.
+### 2.1 Funcionalidades principais:
 1. Motor do jogo:
 * Ordem aleatória de palavras pré definidas;
 * Detecção de acertos e erros;
@@ -27,23 +27,23 @@ A Forca é um jogo de adivinhação de palavras, supostamente originário da Ing
 * Música de fundo;
 * Game over;
 * Vitória
-## 2.2 Arquitetura do código:
+### 2.2 Arquitetura do código:
 ```
 hangman_game/
-├── main.py            # Ponto de entrada do jogo (inicialização e loop principal)<br>
-├── game.py            # Lógica principal do jogo (controle de estado, verificação de vitória/derrota)<br>
-├── gerenciador.py     # Gerenciamento de temas e palavras<br>
-├── ui/                # Interface do usuário<br>
-│   ├── render.py      # Renderização gráfica utilizando Pygame<br>
-│   └── sons.py        # Gerenciamento de efeitos sonoros<br>
-├── ativas/            # Recursos do jogo<br>
-│   ├── imagens/        # Imagens utilizadas no jogo (ex: forca, letras)<br>
-│   └── sons/        # Arquivos de áudio (ex: acertos, erros)<br>
-├── utili/             # Utilitários<br>
-│   ├── config.py      # Configurações e constantes (cores, fontes, tamanhos)<br>
-│   └── ajudantes.py     # Funções auxiliares diversas<br>
+├── main.py            # Ponto de entrada do jogo (inicialização e loop principal)
+├── game.py            # Lógica principal do jogo (controle de estado, verificação de vitória/derrota)
+├── gerenciador.py     # Gerenciamento de temas e palavras
+├── ui/                # Interface do usuário
+│   ├── render.py      # Renderização gráfica utilizando Pygame
+│   └── sons.py        # Gerenciamento de efeitos sonoros
+├── ativas/            # Recursos do jogo
+│   ├── imagens/        # Imagens utilizadas no jogo (ex: forca, letras)
+│   └── sons/        # Arquivos de áudio (ex: acertos, erros)
+├── utili/             # Utilitários
+│   ├── config.py      # Configurações e constantes (cores, fontes, tamanhos)
+│   └── ajudantes.py     # Funções auxiliares diversas
 └── data/
-    └── palavras.json     # Arquivo JSON contendo os temas e suas respectivas palavras<br>
+    └── palavras.json     # Arquivo JSON contendo os temas e suas respectivas palavras
 ```
 ## 3. Etapas de entrega(Cronograma detalhado):
 
@@ -74,6 +74,7 @@ hangman_game/
 * Documentação e Preparação para Entrega
 
 ## 4. Requisitos técnicos: 
+### 4.1 Dependências:
 ```
 Pygame==2.5.2
 
